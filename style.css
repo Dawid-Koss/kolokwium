@@ -1,0 +1,36 @@
+#lewy{
+    height: 925px;
+    width: 15%;
+    border: 1px;
+    border-style: solid;
+    float: left;   
+}
+
+#prawy{
+    height: 925px;
+    width: 83%;
+    float: right;
+    border: 1px;
+    border-style: solid;
+}
+
+#link{
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+}
+
+form{
+    text-align: center;
+}
+
+#przycisk{
+    text-align: center;
+}
+
+button{
+    text-decoration: underline;
+    font-weight: bold;
+}

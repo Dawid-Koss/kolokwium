@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="lewy">
+        <h1>Kalkulator mnożenia</h1>
+        <p id="link">
+            <a href="https://github.com/Dawid-Koss/kolokwium">Link do repozytorium</a>
+        </p>
+        <form action="">
+            Liczba 1: <input type="number" id="pierwsza" min="1" step="1"><br><br>
+            Liczba 2: <input type="number" id="druga" min="1" step="1"><br>
+        </form>
+        <p id="przycisk">
+            <button onclick="przelicz()">Przelicz</button><br>
+        </p>
+    </div>
+    <div id="prawy">
+        <span id="wynik"></span>
+    </div>
+    
+</body>
+</html>
+<script>
+    function przelicz(){
+        var pierwsza = parseFloat(document.getElementById("pierwsza").value)
+        var druga = parseFloat(document.getElementById("druga").value)
+        if (!pierwsza || !druga){
+            alert("Uzupełnij oba pola")
+            return
+        }
+        if (!(Number.isInteger(pierwsza)) || !(Number.isInteger(druga))){
+            alert("Wpisz liczby calkowite")
+            return
+        }
+        if (pierwsza < 0 || druga < 0){
+            alert("Podałeś liczby mniejsze od zera")
+        }else{
+            var mnozenie = pierwsza * druga
+            document.getElementById("wynik").innerHTML = "Wynik mnożenia "+pierwsza+" i "+druga+" to "+mnozenie;
+        }
+        
+    }
+</script>
